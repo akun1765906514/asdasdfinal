@@ -1,0 +1,15 @@
+# 忽略数据集
+BJTU_RAO_BOGIE_Datasets/
+
+# 忽略所有的 PyTorch 模型权重文件
+*.pth
+*.pt
+*.ckpt
+
+# 忽略 Python 和 IDE 的缓存
+__pycache__/
+.idea/
+.vscode/
+
+# 忽略可能存在的训练日志
+runs/
